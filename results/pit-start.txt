@@ -1,0 +1,446 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< mn.edu.must.sqat:lab16-final >--------------------
+[INFO] Building lab16-final 1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- pitest:1.18.2:mutationCoverage (default-cli) @ lab16-final ---
+[INFO] Root dir is : C:\lab16-pit-test
+[INFO] Found plugin : Default csv report plugin
+[INFO] Found plugin : Default xml report plugin
+[INFO] Found plugin : Default html report plugin
+[INFO] Found plugin : Static initializer code detector plugin
+[INFO] Found plugin : Excluded annotations plugin
+[INFO] Found plugin : Try with resources filter
+[INFO] Found plugin : Inlined finally block filter plugin
+[INFO] Found plugin : Implicit null check filter
+[INFO] Found plugin : Method reference null check filter
+[INFO] Found plugin : For each loop filter
+[INFO] Found plugin : Enum junk filter
+[INFO] Found plugin : Record junk mutation filter
+[INFO] Found plugin : String switch filter
+[INFO] Found plugin : Assertions filter
+[INFO] Found plugin : Enum switch filter
+[INFO] Found plugin : Logging calls filter
+[INFO] Found plugin : Infinite for loop filter
+[INFO] Found plugin : Long running iterator loop filter
+[INFO] Found plugin : For loop counter filter
+[INFO] Found plugin : Kotlin junk mutations filter
+[INFO] Found plugin : Groovy junk mutations filter
+[INFO] Found plugin : Max mutations per class limit
+[INFO] Found plugin : Equals shortcut equivalent mutant filter
+[INFO] Found plugin : Trivial return vals equivalence filter
+[INFO] Found plugin : Filters mutants with line number <= 1
+[INFO] Found plugin : Division by one equivalent mutant filter
+[INFO] Found plugin : Lombok junk mutations filter
+[INFO] Found plugin : Filter mutations to defensive wrappers such as unmodifiableCollection on return or field write
+[INFO] Found plugin : Mutant export plugin
+[INFO] Found plugin : Auto add java.awt.headless=true to keep keyboard focus on Mac OS
+[INFO] Found plugin : Auto set number of threads based on machine
+[INFO] Found plugin : Automatically add -ea to launch args to enable assertions
+[INFO] Found plugin : Default build verifier
+[INFO] Found plugin : Detect missing JUnit5 plugin
+[INFO] Found plugin : Detect missing TestNG plugin
+[INFO] Found plugin : Detect missing kotlin plugin
+[INFO] Found plugin : Detect missing spring plugin
+[INFO] Found plugin : Default coverage exporter
+[INFO] Found shared classpath plugin : Default mutation engine
+[INFO] Found shared classpath plugin : JUnit 5 test framework support
+[INFO] Found shared classpath plugin : JUnit plugin
+[INFO] Found shared classpath plugin : Support for mocking frameworks using javassist
+[INFO] Found shared classpath plugin : Reset environment for javassist
+[INFO] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_SWITCH
+[INFO] Adding org.pitest:pitest-junit5-plugin to SUT classpath
+[INFO] Adding org.pitest:pitest to SUT classpath
+[INFO] Auto adding org.junit.platform:junit-platform-launcher:jar:1.9.3 < central (https://repo.maven.apache.org/maven2, default, releases) to classpath.
+[INFO] Mutating from C:\lab16-pit-test\target\classes
+7:49:23 pm PIT >> INFO : Project base directory is C:\lab16-pit-test
+7:49:23 pm PIT >> INFO : ---------------------------------------------------------------------------
+7:49:23 pm PIT >> INFO : Enabled (+) and disabled (-) features.
+7:49:23 pm PIT >> INFO : -----------------------------------------
+7:49:23 pm PIT >> INFO : +auto_assertionsAutomatically add -ea to launch args to enable assertions
+7:49:23 pm PIT >> INFO : +defaultcoverageDefault coverage exporter
+7:49:23 pm PIT >> INFO : +fann           Filters mutations in classes and methods with matching annotations of class or runtime retention
+7:49:23 pm PIT >> INFO :   [annotation]    Annotation to avoid (full package name not required)
+7:49:23 pm PIT >> INFO : +fassert        Filters mutations in compiler generated code for assertions
+7:49:23 pm PIT >> INFO : +fenum          Filters junk mutations in enums
+7:49:23 pm PIT >> INFO : +feswitch       Filters mutations in switch statements on enums
+7:49:23 pm PIT >> INFO : +ffblock        Filters mutations in code duplicated by finally block inlining
+7:49:23 pm PIT >> INFO : +ffeach         Filters mutations in compiler generated code that implements for each loops
+7:49:23 pm PIT >> INFO : +ffloop         Filters any mutations to increments in for loops as they may cause timeouts
+7:49:23 pm PIT >> INFO : +fgroovy        Filters out junk mutations in groovy code
+7:49:23 pm PIT >> INFO : +finfinc        Filters mutations to increments that may cause infinite loops
+7:49:23 pm PIT >> INFO : +finfit         Filters mutations that may cause infinite loops by removing calls to iterator.next
+7:49:23 pm PIT >> INFO : +finull         Filters mutations in compiler generated code that checks for null by calling getClass
+7:49:23 pm PIT >> INFO : +fkotlin        Filters out junk mutations in bytecode created by compiler for kotlin language features
+7:49:23 pm PIT >> INFO : +flogcall       Filters mutations in code that makes calls to logging frameworks
+7:49:23 pm PIT >> INFO : +fmrnull        Filters mutations in compiler generated code that inserts Objects.requireNonNull for method references
+7:49:23 pm PIT >> INFO : +frecord        Filters mutations in compiler generated record code
+7:49:23 pm PIT >> INFO : +fretequiv      Filters return vals mutants with bytecode equivalent to the unmutated class
+7:49:23 pm PIT >> INFO : +fsequivdiv     Filters equivalent mutations of the form x * -1 -> x / -1
+7:49:23 pm PIT >> INFO : +fsequivequals  Filters equivalent mutations that affect only performance in short cutting equals methods
+7:49:23 pm PIT >> INFO : +fstati         Filters mutations in static initializers and code called only from them
+7:49:23 pm PIT >> INFO : +fstrswitch     Filters mutations in compiler generated code for string switch statements
+7:49:23 pm PIT >> INFO : +ftrywr         Filters mutations in code generated for try with resources statements
+7:49:23 pm PIT >> INFO : +lombok         Filters out junk mutations generated by lombok
+7:49:23 pm PIT >> INFO : +macos_focus    Auto add java.awt.headless=true to keep keyboard focus on Mac OS
+7:49:23 pm PIT >> INFO : -auto_threads   Auto set number of threads based on machine
+7:49:23 pm PIT >> INFO : -classlimit     Limits the maximum number of mutations per class
+7:49:23 pm PIT >> INFO :   [limit]         Integer value for maximum mutations to create per class
+7:49:23 pm PIT >> INFO : -export         Exports mutants bytecode and other details to disk
+7:49:23 pm PIT >> INFO : -funmodifiablecollectionFilter mutations to defensive wrappers such as unmodifiableCollection on return or field write
+7:49:23 pm PIT >> INFO : -nofirstline    Filters mutants with line number <= 1
+7:49:23 pm PIT >> INFO : ---------------------------------------------------------------------------
+7:49:24 pm PIT >> FINE : Running report with ReportOptions[mode=NORMAL, targetClasses=[mn.edu.must.sqat.TicketPricing], excludedMethods=[], excludedClasses=[], excludedTestClasses=[], codePaths=[C:\lab16-pit-test\target\classes], reportDir='C:\lab16-pit-test\target\pit-reports', historyInputLocation=null, historyOutputLocation=null, sourceDirs=[C:\lab16-pit-test\src\main\java, C:\lab16-pit-test\src\test\java], classPathElements=[C:\lab16-pit-test\target\test-classes, C:\lab16-pit-test\target\classes, C:\Users\User\.m2\repository\org\junit\jupiter\junit-jupiter\5.9.3\junit-jupiter-5.9.3.jar, C:\Users\User\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.9.3\junit-jupiter-api-5.9.3.jar, C:\Users\User\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar, C:\Users\User\.m2\repository\org\junit\platform\junit-platform-commons\1.9.3\junit-platform-commons-1.9.3.jar, C:\Users\User\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar, C:\Users\User\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.9.3\junit-jupiter-params-5.9.3.jar, C:\Users\User\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.9.3\junit-jupiter-engine-5.9.3.jar, C:\Users\User\.m2\repository\org\junit\platform\junit-platform-engine\1.9.3\junit-platform-engine-1.9.3.jar, C:\Users\User\.m2\repository\org\pitest\pitest-junit5-plugin\1.2.2\pitest-junit5-plugin-1.2.2.jar, C:\Users\User\.m2\repository\org\pitest\pitest\1.18.2\pitest-1.18.2.jar, C:\Users\User\.m2\repository\org\junit\platform\junit-platform-launcher\1.9.3\junit-platform-launcher-1.9.3.jar], mutators=[STRONGER], features=[], jvmArgs=[-ea, -Djava.awt.headless=true], argLine=null, numberOfThreads=1, timeoutFactor=1.25, timeoutConstant=3000, targetTests=[^mn\.edu\.must\.sqat\.TicketPricingTest$], loggingClasses=[], verbosity=VERBOSE, failWhenNoMutations=true, skipFailingTests=false, outputs=[HTML], groupConfig=TestGroupConfig [excludedGroups=[], includedGroups=[]], fullMutationMatrix=false, mutationUnitSize=0, shouldCreateTimestampedReports=false, detectInlinedCode=true, exportLineCoverage=false, mutationThreshold=0, coverageThreshold=0, testStrengthThreshold=0, mutationEngine='gregor', javaExecutable='null', includeLaunchClasspath=true, properties={}, maxSurvivors=0, excludedRunners=[], includedTestMethods=[], testPlugin='', projectBase=C:\lab16-pit-test, inputEncoding=UTF-8, outputEncoding=windows-1252, reportCoverage=true, arcmutateMissing=true]
+7:49:24 pm PIT >> FINE : System class path is C:/Program Files/Apache/Maven/apache-maven-3.9.10/boot/plexus-classworlds-2.9.0.jar
+7:49:24 pm PIT >> FINE : Maximum available memory is 4018 mb
+7:49:24 pm PIT >> INFO : Created 1 mutation test units in pre scan
+7:49:24 pm PIT >> FINE : MINION : Installing PIT agent
+7:49:24 pm PIT >> INFO : Sending 1 test classes to minion
+7:49:24 pm PIT >> INFO : Sent tests to minion
+7:49:24 pm PIT >> INFO : MINION : 7:49:24 pm PIT >> FINE : Expecting 1 tests classes from parent
+7:49:24 pm PIT >> INFO : MINION : 7:49:24 pm PIT >> FINE : Tests classes received
+7:49:24 pm PIT >> INFO : MINION : 7:49:24 pm PIT >> INFO : Checking environment
+7:49:25 pm PIT >> INFO : MINION : 7:49:25 pm PIT >> FINE : Gathering coverage for test Description [testClass=mn.edu.must.sqat.TicketPricingTest, name=[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:negativeAgeThrows()]]
+7:49:25 pm PIT >> INFO : MINION : 7:49:25 pm PIT >> FINE : Gathering coverage for test Description [testClass=mn.edu.must.sqat.TicketPricingTest, name=[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]
+7:49:25 pm PIT >> INFO : MINION : 7:49:25 pm PIT >> FINE : Gathering coverage for test Description [testClass=mn.edu.must.sqat.TicketPricingTest, name=[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:toddlerFree()]]
+7:49:25 pm PIT >> INFO : MINION : 7:49:25 pm PIT >> FINE : Gathering coverage for test Description [testClass=mn.edu.must.sqat.TicketPricingTest, name=[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]]
+7:49:25 pm PIT >> INFO : MINION : 7:49:25 pm PIT >> FINE : Gathering coverage for test Description [testClass=mn.edu.must.sqat.TicketPricingTest, name=[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:zeroGroupThrows()]]
+7:49:25 pm PIT >> INFO : MINION : 7:49:25 pm PIT >> FINE : Gathering coverage for test Description [testClass=mn.edu.must.sqat.TicketPricingTest, name=[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()]]
+7:49:25 pm PIT >> INFO : MINION : 7:49:25 pm PIT >> FINE : Gathering coverage for test Description [testClass=mn.edu.must.sqat.TicketPricingTest, name=[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]]
+7:49:25 pm PIT >> INFO : MINION : 7:49:25 pm PIT >> FINE : Gathering coverage for test Description [testClass=mn.edu.must.sqat.TicketPricingTest, name=[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()]]
+7:49:25 pm PIT >> INFO : MINION : 7:49:25 pm PIT >> INFO : Found 8 tests
+7:49:25 pm PIT >> INFO : MINION : 7:49:25 pm PIT >> INFO : 8 tests discovered
+7:49:25 pm PIT >> INFO : MINION : 7:49:25 pm PIT >> INFO : All 8 tests were executed as part of discovery.
+/-\|/-\|7:49:25 pm PIT >> FINE : Coverage generator Minion exited ok
+7:49:25 pm PIT >> INFO : Calculated coverage in 1 seconds.
+7:49:25 pm PIT >> FINE : Used memory after coverage calculation 19 mb
+7:49:25 pm PIT >> FINE : Free Memory after coverage calculation 48 mb
+7:49:25 pm PIT >> INFO : Created 1 mutation test units
+7:49:25 pm PIT >> FINE : Used memory before analysis start 20 mb
+7:49:25 pm PIT >> FINE : Free Memory before analysis start 46 mb
+7:49:25 pm PIT >> FINE : Running 1 units
+stdout  : Installing PIT agent
+stderr  : 7:49:26 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[4], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=TicketPricing.java, block=[0], lineNumber=33, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:toddlerFree()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:negativeAgeThrows()]]]
+stderr  : 7:49:26 pm PIT >> FINE : mutating method basePrice
+stderr  : 7:49:26 pm PIT >> FINE : 7 relevant test for basePrice
+stderr  : 7:49:26 pm PIT >> FINE : replaced class with mutant in 10 ms
+stderr  : 7:49:26 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:26 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[4], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]]
+stderr  : 7:49:26 pm PIT >> FINE : processed mutation in 141 ms.
+7:49:26 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[4], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]]
+stderr  : 7:49:26 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[21], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=TicketPricing.java, block=[4], lineNumber=36, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:toddlerFree()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+stderr  : 7:49:26 pm PIT >> FINE : mutating method basePrice
+stderr  : 7:49:26 pm PIT >> FINE : 6 relevant test for basePrice
+stderr  : 7:49:26 pm PIT >> FINE : replaced class with mutant in 14 ms
+stderr  : 7:49:26 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:26 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[21], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
+stderr  : 7:49:26 pm PIT >> FINE : processed mutation in 85 ms.
+stderr  : 7:49:26 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[41], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=TicketPricing.java, block=[8], lineNumber=42, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+7:49:26 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[21], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
+stderr  : 7:49:26 pm PIT >> FINE : mutating method basePrice
+stderr  : 7:49:26 pm PIT >> FINE : 4 relevant test for basePrice
+stderr  : 7:49:26 pm PIT >> FINE : replaced class with mutant in 22 ms
+stderr  : 7:49:26 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:26 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[41], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]]7:49:26 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[41], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]]
+
+stderr  : 7:49:26 pm PIT >> FINE : processed mutation in 50 ms.
+stderr  : 7:49:26 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=TicketPricing.java, block=[6], lineNumber=57, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+stderr  : 7:49:26 pm PIT >> FINE : mutating method finalPrice
+stderr  : 7:49:26 pm PIT >> FINE : 2 relevant test for finalPrice
+stderr  : 7:49:26 pm PIT >> FINE : replaced class with mutant in 17 ms
+stderr  : 7:49:26 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:26 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]
+stderr  : 7:49:26 pm PIT >> FINE : processed mutation in 45 ms.
+stderr  : 7:49:26 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[21], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF], filename=TicketPricing.java, block=[4], lineNumber=36, description=removed conditional - replaced comparison check with true, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:toddlerFree()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+7:49:26 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]
+stderr  : 7:49:26 pm PIT >> FINE : mutating method basePrice
+stderr  : 7:49:26 pm PIT >> FINE : 6 relevant test for basePrice
+stderr  : 7:49:26 pm PIT >> FINE : replaced class with mutant in 13 ms
+stderr  : 7:49:26 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:26 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[21], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]]
+stderr  : 7:49:26 pm PIT >> FINE : processed mutation in 29 ms.
+stderr  : 7:49:26 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[29], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator], filename=TicketPricing.java, block=[5], lineNumber=55, description=Replaced integer division with multiplication, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]]]
+7:49:26 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[21], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]]
+stderr  : 7:49:26 pm PIT >> FINE : mutating method finalPrice
+stderr  : 7:49:26 pm PIT >> FINE : 1 relevant test for finalPrice
+stderr  : 7:49:26 pm PIT >> FINE : replaced class with mutant in 13 ms
+stderr  : 7:49:26 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:26 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[29], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] detected = SURVIVED
+stderr  : 7:49:26 pm PIT >> FINE : processed mutation in 30 ms.
+stderr  : 7:49:26 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[23], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE], filename=TicketPricing.java, block=[4], lineNumber=54, description=removed conditional - replaced equality check with false, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+stderr  : 7:49:26 pm PIT >> FINE : mutating method finalPrice
+7:49:26 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[29], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] SURVIVED
+stderr  : 7:49:26 pm PIT >> FINE : 2 relevant test for finalPrice
+stderr  : 7:49:26 pm PIT >> FINE : replaced class with mutant in 15 ms
+stderr  : 7:49:26 pm PIT >> FINE : Running 1 units
+7:49:26 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[23], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]]
+stderr  : 7:49:26 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[23], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]]
+stderr  : 7:49:26 pm PIT >> FINE : processed mutation in 32 ms.
+stderr  : 7:49:26 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[45], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator], filename=TicketPricing.java, block=[9], lineNumber=43, description=replaced int return with 0 for mn/edu/must/sqat/TicketPricing::basePrice, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]]]
+stderr  : 7:49:26 pm PIT >> FINE : mutating method basePrice
+stderr  : 7:49:26 pm PIT >> FINE : 1 relevant test for basePrice
+stderr  : 7:49:26 pm PIT >> FINE : replaced class with mutant in 16 ms
+stderr  : 7:49:26 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:26 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[45], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]]
+stderr  : 7:49:26 pm PIT >> FINE : processed mutation in 38 ms.
+stderr  : 7:49:26 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[31], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=TicketPricing.java, block=[6], lineNumber=39, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+7:49:26 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[45], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]]
+stderr  : 7:49:26 pm PIT >> FINE : mutating method basePrice
+stderr  : 7:49:26 pm PIT >> FINE : 5 relevant test for basePrice
+stderr  : 7:49:26 pm PIT >> FINE : replaced class with mutant in 14 ms
+stderr  : 7:49:26 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:26 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[31], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()]]
+stderr  : 7:49:26 pm PIT >> FINE : processed mutation in 38 ms.
+stderr  : 7:49:26 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[42], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator], filename=TicketPricing.java, block=[7], lineNumber=58, description=Replaced integer multiplication with division, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+stderr  : 7:49:26 pm PIT >> FINE : mutating method finalPrice
+stderr  : 7:49:26 pm PIT >> FINE : 1 relevant test for finalPrice
+7:49:26 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[31], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()]]
+stderr  : 7:49:26 pm PIT >> FINE : replaced class with mutant in 19 ms
+stderr  : 7:49:26 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:26 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[42], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]
+7:49:26 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[42], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]
+stderr  : 7:49:26 pm PIT >> FINE : processed mutation in 32 ms.
+stderr  : 7:49:26 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[50], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator], filename=TicketPricing.java, block=[8], lineNumber=60, description=replaced int return with 0 for mn/edu/must/sqat/TicketPricing::finalPrice, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+stderr  : 7:49:26 pm PIT >> FINE : mutating method finalPrice
+stderr  : 7:49:26 pm PIT >> FINE : 2 relevant test for finalPrice
+stderr  : 7:49:26 pm PIT >> FINE : replaced class with mutant in 19 ms
+stderr  : 7:49:26 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:26 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[50], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]]
+stderr  : 7:49:26 pm PIT >> FINE : processed mutation in 33 ms.
+stderr  : 7:49:26 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF], filename=TicketPricing.java, block=[6], lineNumber=57, description=removed conditional - replaced comparison check with true, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+7:49:26 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[50], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]]
+stderr  : 7:49:26 pm PIT >> FINE : mutating method finalPrice
+stderr  : 7:49:26 pm PIT >> FINE : 2 relevant test for finalPrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 15 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF] detected = SURVIVED
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 38 ms.
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF] SURVIVED
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[7], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=TicketPricing.java, block=[1], lineNumber=33, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:toddlerFree()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method basePrice
+stderr  : 7:49:27 pm PIT >> FINE : 6 relevant test for basePrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 18 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[7], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 74 ms.
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[44], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator], filename=TicketPricing.java, block=[7], lineNumber=58, description=Replaced integer division with multiplication, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method finalPrice
+stderr  : 7:49:27 pm PIT >> FINE : 1 relevant test for finalPrice
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[7], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 15 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[44], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 26 ms.
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[5], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=TicketPricing.java, block=[0], lineNumber=50, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:zeroGroupThrows()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[44], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method finalPrice
+stderr  : 7:49:27 pm PIT >> FINE : 3 relevant test for finalPrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 14 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[5], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:zeroGroupThrows()]]
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[5], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:zeroGroupThrows()]]
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 29 ms.
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[7], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF], filename=TicketPricing.java, block=[1], lineNumber=33, description=removed conditional - replaced comparison check with true, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:toddlerFree()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method basePrice
+stderr  : 7:49:27 pm PIT >> FINE : 6 relevant test for basePrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 14 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[7], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]]
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[7], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]]
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 28 ms.
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[23], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF], filename=TicketPricing.java, block=[4], lineNumber=54, description=removed conditional - replaced equality check with true, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method finalPrice
+stderr  : 7:49:27 pm PIT >> FINE : 2 relevant test for finalPrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 19 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[23], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]]
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 32 ms.
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[30], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator], filename=TicketPricing.java, block=[5], lineNumber=55, description=Replaced integer addition with subtraction, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]]]
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[23], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method finalPrice
+stderr  : 7:49:27 pm PIT >> FINE : 1 relevant test for finalPrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 18 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[30], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]]
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 35 ms.
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[30], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]]
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[5], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=TicketPricing.java, block=[0], lineNumber=50, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:zeroGroupThrows()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method finalPrice
+stderr  : 7:49:27 pm PIT >> FINE : 3 relevant test for finalPrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 18 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[5], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]]
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 39 ms.
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[7], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=TicketPricing.java, block=[1], lineNumber=33, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:toddlerFree()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[5], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method basePrice
+stderr  : 7:49:27 pm PIT >> FINE : 6 relevant test for basePrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 18 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[7], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = SURVIVED
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[7], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] SURVIVED
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 73 ms.
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[50], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator], filename=TicketPricing.java, block=[10], lineNumber=45, description=replaced int return with 0 for mn/edu/must/sqat/TicketPricing::basePrice, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method basePrice
+stderr  : 7:49:27 pm PIT >> FINE : 3 relevant test for basePrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 15 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[50], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()]]
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 32 ms.
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[50], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()]]
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[41], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=TicketPricing.java, block=[8], lineNumber=42, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method basePrice
+stderr  : 7:49:27 pm PIT >> FINE : 4 relevant test for basePrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 18 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[41], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 55 ms.
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[31], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF], filename=TicketPricing.java, block=[6], lineNumber=39, description=removed conditional - replaced comparison check with true, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method basePrice
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[41], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
+stderr  : 7:49:27 pm PIT >> FINE : 5 relevant test for basePrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 17 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[31], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]]
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 33 ms.
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[21], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=TicketPricing.java, block=[4], lineNumber=36, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:toddlerFree()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[31], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method basePrice
+stderr  : 7:49:27 pm PIT >> FINE : 6 relevant test for basePrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 15 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[21], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:toddlerFree()]]7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[21], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:toddlerFree()]]
+
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 36 ms.
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[5], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF], filename=TicketPricing.java, block=[0], lineNumber=50, description=removed conditional - replaced comparison check with true, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:zeroGroupThrows()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method finalPrice
+stderr  : 7:49:27 pm PIT >> FINE : 3 relevant test for finalPrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 20 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[5], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]]
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 42 ms.
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[4], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF], filename=TicketPricing.java, block=[0], lineNumber=33, description=removed conditional - replaced comparison check with true, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:toddlerFree()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:negativeAgeThrows()]]]
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[5], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method basePrice
+stderr  : 7:49:27 pm PIT >> FINE : 7 relevant test for basePrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 22 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[4], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:negativeAgeThrows()]]
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[4], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:negativeAgeThrows()]]
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 88 ms.
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=TicketPricing.java, block=[6], lineNumber=57, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method finalPrice
+stderr  : 7:49:27 pm PIT >> FINE : 2 relevant test for finalPrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 21 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 42 ms.
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[41], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF], filename=TicketPricing.java, block=[8], lineNumber=42, description=removed conditional - replaced comparison check with true, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=finalPrice, methodDesc=(IZI)I], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method basePrice
+stderr  : 7:49:27 pm PIT >> FINE : 4 relevant test for basePrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 17 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[41], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()]]7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[41], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()]]
+
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 38 ms.
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[35], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator], filename=TicketPricing.java, block=[7], lineNumber=40, description=replaced int return with 0 for mn/edu/must/sqat/TicketPricing::basePrice, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()]]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method basePrice
+stderr  : 7:49:27 pm PIT >> FINE : 1 relevant test for basePrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 17 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[35], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator] KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()]]
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[35], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator] detected = KILLED by [mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()]]
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 29 ms.
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[4], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=TicketPricing.java, block=[0], lineNumber=33, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:toddlerFree()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:negativeAgeThrows()]]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method basePrice
+stderr  : 7:49:27 pm PIT >> FINE : 7 relevant test for basePrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 15 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[4], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[4], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 75 ms.
+stderr  : 7:49:27 pm PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[31], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=TicketPricing.java, block=[6], lineNumber=39, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()], mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]]]
+stderr  : 7:49:27 pm PIT >> FINE : mutating method basePrice
+stderr  : 7:49:27 pm PIT >> FINE : 5 relevant test for basePrice
+stderr  : 7:49:27 pm PIT >> FINE : replaced class with mutant in 19 ms
+stderr  : 7:49:27 pm PIT >> FINE : Running 1 units
+stderr  : 7:49:27 pm PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[31], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
+stderr  : 7:49:27 pm PIT >> FINE : processed mutation in 70 ms.
+7:49:27 pm PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.TicketPricing, method=basePrice, methodDesc=(I)I], indexes=[31], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
+7:49:27 pm PIT >> FINE : Exit code was - OK
+7:49:27 pm PIT >> FINE : Minion exited ok
+/7:49:28 pm PIT >> INFO : Completed in 3 seconds
+================================================================================
+- Mutators
+================================================================================
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+>> Generated 7 Killed 6 (86%)
+> KILLED 6 SURVIVED 1 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+>> Generated 7 Killed 2 (29%)
+> KILLED 2 SURVIVED 5 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+>> Generated 4 Killed 4 (100%)
+> KILLED 4 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+>> Generated 1 Killed 1 (100%)
+> KILLED 1 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF
+>> Generated 7 Killed 6 (86%)
+> KILLED 6 SURVIVED 1 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+>> Generated 4 Killed 3 (75%)
+> KILLED 3 SURVIVED 1 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+>> Generated 1 Killed 1 (100%)
+> KILLED 1 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+================================================================================
+- Timings
+================================================================================
+> pre-scan for mutations : < 1 second
+> scan classpath : < 1 second
+> coverage and dependency analysis : 1 seconds
+> build mutation tests : < 1 second
+> run mutation analysis : 2 seconds
+--------------------------------------------------------------------------------
+> Total  : 3 seconds
+--------------------------------------------------------------------------------
+================================================================================
+- Statistics
+================================================================================
+>> Line Coverage (for mutated classes only): 18/18 (100%)
+>> 1 tests examined
+>> Generated 31 mutations Killed 23 (74%)
+>> Mutations with no coverage 0. Test strength 74%
+>> Ran 73 tests (2.35 tests per mutation)
+Enhanced functionality available at https://www.arcmutate.com/
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  7.007 s
+[INFO] Finished at: 2026-12-18T19:49:28+08:00
+[INFO] ------------------------------------------------------------------------
