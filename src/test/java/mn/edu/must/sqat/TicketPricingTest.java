@@ -67,4 +67,65 @@ class TicketPricingTest {
     void groupDiscountWeekday() {
         assertEquals(8500, tp.finalPrice(30, false, 10));
     }
+
+    @Test
+    @DisplayName("BVA: 5 настай хүүхэд үнэгүй")
+    void ageFiveIsFree() {
+        assertEquals(0, tp.basePrice(5));
+    }
+
+    @Test
+    @DisplayName("BVA: 6 настай хүүхэд 5000")
+    void ageSixGetsChildPrice() {
+        assertEquals(5000, tp.basePrice(6));
+    }
+
+    @Test
+    @DisplayName("BVA: 17 настай хүүхэд 5000")
+    void ageSeventeenGetsChildPrice() {
+        assertEquals(5000, tp.basePrice(17));
+    }
+
+    @Test
+    @DisplayName("BVA: 18 настай том хүн 10000")
+    void ageEighteenGetsAdultPrice() {
+        assertEquals(10000, tp.basePrice(18));
+    }
+
+
+    @Test
+    @DisplayName("BVA: 64 настай том хүн 10000")
+    void ageSixtyFourGetsAdultPrice() {
+        assertEquals(10000, tp.basePrice(64));
+    }
+
+    @Test
+    @DisplayName("BVA: 65 настай ахмад 4000")
+    void ageSixtyFiveGetsSeniorPrice() {
+        assertEquals(4000, tp.basePrice(65));
+    }
+
+    @Test
+    @DisplayName("BVA: 120 настай хүн хүчинтэй")
+    void ageOneHundredTwentyIsValid() {
+        assertEquals(4000, tp.basePrice(120));
+    }
+
+    @Test
+    @DisplayName("BVA: 121 настай хүн хүчингүй")
+    void ageOneHundredTwentyOneThrows() {
+        assertThrows(IllegalArgumentException.class, () -> tp.basePrice(121));
+    }
+
+    @Test
+    @DisplayName("Амралтын өдөр яг 20 хувийн нэмэгдэлтэй")
+    void weekendAddsExactlyTwentyPercent() {
+        assertEquals(12000, tp.finalPrice(30, true, 1));
+    }
+
+    @Test
+    @DisplayName("9 хүний бүлэгт хөнгөлөлт үйлчлэхгүй")
+    void groupOfNineGetsNoDiscount() {
+        assertEquals(10000, tp.finalPrice(30, false, 9));
+    }
 }
