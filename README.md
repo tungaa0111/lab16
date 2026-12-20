@@ -40,9 +40,9 @@ OS name: "windows 11", version: "10.0", arch: "amd64", family: "Windows"
 
 | Алдаа | Анхны код | Зөв байх нөхцөл | Илрүүлсэн тест | Бодит алдааны мэдээлэл |
 |---|---|---|---|---|
-| 6 настай хүүхдийн үнэ буруу | `if (age <= 6)` | 0–5 нас үнэгүй, 6 наснаас 5000₮ | `ageSixGetsChildPrice` | `expected: <5000> but was: <0>` |
-| 65 настай хүний үнэ буруу | `if (age > 65)` | 65 наснаас 4000₮ | `ageSixtyFiveGetsSeniorPrice` | `expected: <4000> but was: <10000>` |
-| Амралтын өдрийн нэмэгдэл буруу | `price = price + price / 20;` | Үндсэн үнэд 20% нэмэх | `weekendAddsExactlyTwentyPercent` | `expected: <12000> but was: <10500>` |
+| 6 настай хүүхдийн үнэ буруу (36-р мөр) | `if (age <= 6)` | 0–5 нас үнэгүй, 6 наснаас 5000₮ | `ageSixGetsChildPrice` | `expected: <5000> but was: <0>` |
+| 65 настай хүний үнэ буруу (42-р мөр) | `if (age > 65)` | 65 наснаас 4000₮ | `ageSixtyFiveGetsSeniorPrice` | `expected: <4000> but was: <10000>` |
+| Амралтын өдрийн нэмэгдэл буруу (55-р мөр) | `price = price + price / 20;` | Үндсэн үнэд 20% нэмэх | `weekendAddsExactlyTwentyPercent` | `expected: <12000> but was: <10500>` |
 
 Эхний алдаанаас болж 6 настай хүүхэд үнэгүй ангилалд орж байсан. Хоёр дахь алдаанаас болж 65 настай хүн насанд хүрэгчдийн үнээр тооцогдож байв. Харин амралтын өдрийн нэмэгдэл 20% биш 5% болж байсан.
 
@@ -83,6 +83,7 @@ GitHub Actions дээр `mvn -B verify` командыг ажиллуулаха�
 - `src/main/java/mn/edu/must/sqat/TicketPricing.java` — тасалбарын үнийн тооцоолол.
 - `src/test/java/mn/edu/must/sqat/TicketPricingTest.java` — үнийн нөхцөлүүдийг шалгах тестүүд.
 - `results/mvn-test-red.txt` — эхний улаан тестийн үр дүн.
+- `results/direct-push-rejected.txt` — main руу шууд push хийхэд GH013 алдаагаар татгалзсан бодит гаралт.
 - `results/mvn-test-after-senior-fix.txt` — хоёр дахь засварын дараах үр дүн.
 - `results/versions.txt` — Java болон Maven-ийн хувилбарын мэдээлэл.
 - `.github/workflows/ci.yml` — GitHub Actions-ийн тохиргоо.
